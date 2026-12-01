@@ -67,7 +67,7 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   fonts: [
-    /* {
+    {
       name: "Google Sans Code",
       cssVariable: "--font-google-sans-code",
       provider: fontProviders.google(),
@@ -75,7 +75,7 @@ export default defineConfig({
       weights: [300, 400, 500, 600, 700],
       styles: ["normal", "italic"],
       formats: ["woff", "ttf"],
-    }, */
+    },
     {
     name: "Ubuntu",
     cssVariable: "--font-ubuntu",
