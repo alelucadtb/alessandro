@@ -116,9 +116,6 @@
     pre {
       @apply focus-visible:outline-accent focus-visible:border-transparent focus-visible:outline-2 focus-visible:outline-dashed;
     }
-    
-    font-size: 20px;
-    line-height: 1.75;
   }
 
   /* ===== Code Blocks & Syntax Highlighting ===== */

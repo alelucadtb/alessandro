@@ -2,14 +2,14 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://astro-paper.pages.dev/",
+    url: "https://www.alessandrolucatello.com/",
     title: "Alessandro Lucatello",
     description: "Scrivo, leggo e scrivo",
     author: "Alessandro Lucatello",
     profile: "undefined",
     ogImage: "default-og.jpg",
     lang: "en",
-    timezone: "Italy/Rome",
+    timezone: "Europe/Rome",
     dir: "ltr",
   },
   posts: {
